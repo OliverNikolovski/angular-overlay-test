@@ -1,0 +1,8 @@
+<div style="border: 1px dashed black; min-height: 10rem">
+  <ng-template [cdkPortalOutlet]='selectedPortal()'></ng-template>
+</div>
+<h1 *cdkPortal>PORTAL TEST</h1>
+<p #domElement>Some dom content...</p>
+<button (click)="selectedPortal.set(componentPortal)">Render component portal</button>
+<button (click)="selectedPortal.set(templatePortal)">Render template portal</button>
+<button (click)="selectedPortal.set(domPortal)">Render DOM portal</button>
